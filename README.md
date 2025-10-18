@@ -24,18 +24,27 @@ Backend service for uploading, validating, and storing product data from CSV fil
 ## ⚡ Folder Structure
 
 Streamoid_Backend/
-│
-├── controllers/
-│   └── productController.js
-├── models/
-│   └── productModel.js
-├── routes/
-│   └── productRoutes.js
-├── uploads/
-├── .env
-├── server.js
-└── package.json
-
+├── src/
+│ ├── config/
+│ │ └── db.js
+│ ├── controllers/
+│ │ └── productController.js
+│ ├── middleware/
+│ │ └── upload.js
+│ ├── models/
+│ │ └── Product.js
+│ ├── routes/
+│ │ └── productRoutes.js
+│ ├── utils/
+│ │ └── csvValidator.js
+│ ├── app.js
+│ └── server.js
+├── uploads/ # CSV upload folder
+├── .env # Environment variables
+├── .gitignore
+├── products.csv # Sample input CSV
+├── package.json
+└── README.md
 
 
 ---
@@ -71,3 +80,8 @@ mkdir uploads
 npm start
 # or for dev (if nodemon installed)
 npm run dev
+
+
+
+MIT License © 2025 Harsh Patel
+
